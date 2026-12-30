@@ -1,4 +1,4 @@
-## Iustin Ioja - offensive security research
+## Ioja Iustin-Dan - offensive security research
 
 Vulnerability researcher and exploit developer. I find real bugs in real software,
 build the tooling that finds more of them, and learn the internals by implementing
