@@ -13,7 +13,7 @@ professionally since 2026.
 Real vulnerabilities I found, reported, and saw fixed before publishing.
 
 - **CVE-2026-92812** - Decap CMS path traversal (read/write/delete), **Critical, CVSS 9.8**. Found and reported.
-- **CVE-2026-155176** — Omeka S SSRF via media ingest, CVSS 5.3. Found and reported.
+- **CVE-2026-155176** - Omeka S SSRF via media ingest, CVSS 5.3. Found and reported.
 
 Each with root-cause analysis, PoC, and a reproducible Docker lab: **[CVEs](https://github.com/iojaiustin/CVEs)**
 
