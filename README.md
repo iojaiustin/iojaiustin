@@ -21,6 +21,11 @@ Each with root-cause analysis, PoC, and a reproducible Docker lab: **[CVEs](http
 - **[darwin](https://github.com/iojaiustin/darwin)** - coverage-guided fuzzer in C++, written end to end:
   CMPLOG/input-to-state, a hand-rolled forkserver, SanCov + QEMU coverage backends, crash dedup/triage.
   Built to understand the modern greybox stack by implementing each piece, not wiring tools together.
+- **[ambush](https://github.com/iojaiustin/ambush)** - context-aware taint analysis for PHP, a fork of laruence/taint.
+  Judges not just whether user input reaches a sink but whether the sanitizer fits the context it lands in,
+  catching escaped-but-inadequate bugs (htmlspecialchars with ENT_COMPAT inside a single-quoted attribute)
+  that binary taint tools miss. Seven injection families across procedural and OOP sinks; the verdict is
+  computed from the bytes the runtime actually produced, not statically approximated.
 
 ### Binary exploitation
 Working through a linear roadmap: stack/ROP -> heap -> modern mitigations -> Windows kernel -
